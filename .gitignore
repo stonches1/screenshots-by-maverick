@@ -1,0 +1,9 @@
+# Generated screenshot projects (created per-app at runtime)
+**/node_modules/
+**/.next/
+**/dist/
+**/out/
+.DS_Store
+*.log
+npm-debug.log*
+# Playwright browser cache is global, not committed

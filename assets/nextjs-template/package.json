@@ -1,0 +1,21 @@
+{
+  "name": "app-store-screenshots",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "App Store screenshot framing generator (Screenshots by Maverick)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "capture": "node scripts/capture-all.mjs"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.48.0"
+  }
+}
